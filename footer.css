@@ -1,0 +1,144 @@
+footer {
+  background: linear-gradient(180deg, #221c1a 0%, #151211 100%);
+  color: #f3f3f3;
+  margin-top: 60px;
+  position: relative;
+  overflow: hidden;
+  border-top: 4px solid var(--accent, #f59f00);
+}
+
+.footer-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 60px 20px 30px 20px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-brand .tipo {
+  display: inline-block;
+  background-color: #ffffff;
+  padding: 14px 20px;
+  border-radius: var(--radius-md, 14px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  max-width: fit-content;
+}
+
+.footer-brand .tipo .logo-link--footer .logo-icone {
+  width: 56px;
+  height: 56px;
+}
+
+.footer-brand .tipo .logo-link--footer .logo-nome {
+  font-size: 30px;
+}
+
+.footer-brand p {
+  color: #b0a8a6;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.footer-section h4 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 20px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h4::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 36px;
+  height: 3px;
+  background-color: var(--primary, #c92a2a);
+  border-radius: 2px;
+}
+
+.footer-icone {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-icone p,
+.footer-icone a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #dfd9d7;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.footer-icone a:hover {
+  color: var(--accent, #f59f00);
+  transform: translateX(4px);
+}
+
+.footer-icone img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.footer-parceiros {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-parceiros .logo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.footer-parceiros .logo-grid img {
+  height: 36px;
+  width: auto;
+  padding: 6px 12px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.25s;
+  object-fit: contain;
+}
+
+.footer-parceiros .logo-grid img:hover {
+  background-color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 22px 20px;
+  text-align: center;
+  color: #8c8280;
+  font-size: 13px;
+  background-color: #0f0d0c;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 40px 20px 25px;
+  }
+}

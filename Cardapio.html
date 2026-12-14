@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="Imagens-Cardapio/logo-icone.png" type="image/png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="stylesheet" href="menu.css" />
+  <link rel="stylesheet" href="footer.css" />
+  <link rel="stylesheet" href="Cardapio.css" />
+  <link rel="stylesheet" href="cart.css" />
+  <title>Cardápio Completo | Pizzaria Delivery</title>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <section class="top-header">
+      <div class="interface">
+        <div class="logotipo">
+          <a href="inicio.html" class="logo-link"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="48" height="48" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <div class="top-header-info">
+          <span><i class="bi bi-clock-fill"></i> Ter a Dom: 18h às 23h30</span>
+          <span><i class="bi bi-geo-alt-fill"></i> Entregamos em toda a região</span>
+        </div>
+        <div class="midia-social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link social-instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://web.whatsapp.com/" target="_blank" rel="noopener" class="social-link social-whatsapp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link social-facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-header">
+      <div class="interface">
+        <nav>
+          <ul>
+            <li><a href="inicio.html"><i class="bi bi-house-door"></i> INÍCIO</a></li>
+            <li><a href="Cardapio.html" class="active"><i class="bi bi-book"></i> CARDÁPIO</a></li>
+            <li><a href="Lojas.html"><i class="bi bi-shop"></i> LOJAS</a></li>
+            <li><a href="fale-conosco.html"><i class="bi bi-chat-dots"></i> FALE CONOSCO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </header>
+
+  <!-- BANNER / CABEÇALHO DO CARDÁPIO -->
+  <section class="menu-page-header">
+    <div class="interface">
+      <span class="hero-badge" style="background-color: var(--accent); color: var(--dark); padding: 5px 16px; border-radius: 50px; font-weight: 700; font-size: 13px; display: inline-block; margin-bottom: 12px;">🍕 Nosso Menu Artesanal</span>
+      <h1>Cardápio Gourmet</h1>
+      <p>Todas as pizzas são produzidas com massa de longa fermentação e assadas na perfeição.</p>
+      
+      <!-- BUSCA -->
+      <div class="menu-search">
+        <input type="search" id="buscaPizza" placeholder="Buscar pizza..." aria-label="Buscar pizza" />
+      </div>
+
+      <!-- FILTROS -->
+      <div class="category-filters">
+        <button class="filter-btn active" onclick="filtrarCategoria('todas', this)"><i class="bi bi-grid"></i> Todas</button>
+        <button class="filter-btn" onclick="filtrarCategoria('salgadas', this)"><i class="bi bi-fire"></i> Pizzas Salgadas</button>
+        <button class="filter-btn" onclick="filtrarCategoria('doces', this)"><i class="bi bi-heart"></i> Pizzas Doces</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="interface">
+    <!-- SEÇÃO PIZZAS SALGADAS -->
+    <section class="menu-section" id="secao-salgadas">
+      <h2 class="category-title"><i class="bi bi-fire"></i> Pizzas Salgadas Tradicionais & Especiais</h2>
+      
+      <div class="menu-grid">
+        <!-- Pepperoni -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/pepperoni.png" alt="Pizza Pepperoni" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Pepperoni Especial</h3>
+            <p class="menu-card-desc">Molho de tomate pelado, mussarela derretida, fatias crocantes de pepperoni, orégano e azeitonas pretas.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="58.90"><span class="preco-a-partir">a partir de</span> R$ 48,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toscana -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Toscana.png" alt="Pizza Toscana" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Toscana Gourmet</h3>
+            <p class="menu-card-desc">Molho de tomate especial, mussarela, calabresa toscana fatiada, requeijão cremoso e manjericão fresco.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="56.90"><span class="preco-a-partir">a partir de</span> R$ 46,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Búfala -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Bufala.png" alt="Pizza de Búfala" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Búfala Premium</h3>
+            <p class="menu-card-desc">Molho de tomate, mussarela, tomate cereja confitado, mussarela de búfala fresca, orégano e azeitonas.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="54.90"><span class="preco-a-partir">a partir de</span> R$ 44,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brócolis -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/brocolis.png" alt="Pizza de Brócolis" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Brócolis com Alho</h3>
+            <p class="menu-card-desc">Molho artesanal, mussarela, brócolis ao vapor salteado no azeite, queijo parmesão e lâminas de alho frito.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="51.90"><span class="preco-a-partir">a partir de</span> R$ 41,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carne Seca -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Carne-seca.png" alt="Pizza Carne Seca" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Carne Seca Desfiada</h3>
+            <p class="menu-card-desc">Carne seca desfiada e temperada na manteiga de garrafa, mussarela, cebola roxa fatiada e azeitonas.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="59.90"><span class="preco-a-partir">a partir de</span> R$ 49,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Atum -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Atum.png" alt="Pizza de Atum" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Atum Nobre</h3>
+            <p class="menu-card-desc">Molho caseiro, mussarela, atum sólido selecionado, rodelas de tomate fresco, cebola fina e azeitonas.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="53.90"><span class="preco-a-partir">a partir de</span> R$ 43,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rúcula Tomate Seco -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/rucula-com-tomate-seco.png" alt="Rúcula com tomate seco" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Rúcula & Tomate Seco</h3>
+            <p class="menu-card-desc">Mussarela, parmesão ralado na hora, tomates secos artesanais marinados no azeite e folhas frescas de rúcula.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="52.90"><span class="preco-a-partir">a partir de</span> R$ 42,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Margherita -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/margherita.png" alt="Pizza Margherita" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Margherita Tradicional</h3>
+            <p class="menu-card-desc">A clássica italiana: molho de tomate fresco, mussarela, fatias de tomate maduro, parmesão e manjericão.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="49.90"><span class="preco-a-partir">a partir de</span> R$ 39,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Queijos -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/4-queijos.png" alt="Quatro Queijos" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Quatro Queijos</h3>
+            <p class="menu-card-desc">Combinação harmoniosa de mussarela, provolone defumado, parmesão curado e requeijão cremoso tipo catupiry.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="57.90"><span class="preco-a-partir">a partir de</span> R$ 47,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lombo -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Lombo.png" alt="Lombo com Requeijão" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Lombo Canadense</h3>
+            <p class="menu-card-desc">Molho especial, fatias de lombo suíno defumado, mussarela e cobertura generosa de requeijão cremoso.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="55.90"><span class="preco-a-partir">a partir de</span> R$ 45,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frango com Cheddar -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Frango-com-cheddar.png" alt="Frango com Cheddar" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Frango com Cheddar</h3>
+            <p class="menu-card-desc">Frango desfiado suculento e bem temperado, queijo mussarela e cheddar cremoso fundido com orégano.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="53.90"><span class="preco-a-partir">a partir de</span> R$ 43,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calabresa -->
+        <div class="menu-card" data-category="salgadas">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Calabresa.png" alt="Pizza Calabresa" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Calabresa Clássica</h3>
+            <p class="menu-card-desc">Calabresa premium finamente fatiada, mussarela derretida, cebola caramelizada e azeitonas pretas.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="48.90"><span class="preco-a-partir">a partir de</span> R$ 38,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO PIZZAS DOCES -->
+    <section class="menu-section" id="secao-doces">
+      <h2 class="category-title"><i class="bi bi-heart-fill" style="color: #e03131;"></i> Pizzas Doces Irresistíveis</h2>
+      
+      <div class="menu-grid">
+        <!-- Banana -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Banana.png" alt="Pizza de Banana" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Banana Caramelizada</h3>
+            <p class="menu-card-desc">Massa crocante, leve toque de mussarela, bananas fatiadas, açúcar mascavo e canela salpicada.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="42.90"><span class="preco-a-partir">a partir de</span> R$ 32,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chocolate M&Ms -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/chocolate-com-mms.png" alt="Chocolate com M&M" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Chocolate com M&M's</h3>
+            <p class="menu-card-desc">Generosa camada de chocolate ao leite nobre derretido coberta com confeitos crocantes de M&M's.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="49.90"><span class="preco-a-partir">a partir de</span> R$ 39,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Merengue -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/merengue.png" alt="Pizza Merengue" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Merengue de Morango</h3>
+            <p class="menu-card-desc">Recheio artesanal de leite condensado cremoso, morangos frescos selecionados e suspiros crocantes.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="48.90"><span class="preco-a-partir">a partir de</span> R$ 38,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chocolate com Morango -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Chocolate-com-morango.png" alt="Chocolate com Morango" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Chocolate com Morangos</h3>
+            <p class="menu-card-desc">A combinação perfeita de chocolate ao leite aveludado e morangos frescos cortados em fatias.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="47.90"><span class="preco-a-partir">a partir de</span> R$ 37,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dois Amores -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/Dois-amores.png" alt="Dois Amores" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Dois Amores Duo</h3>
+            <p class="menu-card-desc">Metade chocolate preto nobre, metade chocolate branco cremoso com toques de morango fresco.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="49.90"><span class="preco-a-partir">a partir de</span> R$ 39,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pistache -->
+        <div class="menu-card" data-category="doces">
+          <div class="menu-card-img">
+            <img src="Imagens-Cardapio/pistache.png" alt="Pizza de Pistache" />
+          </div>
+          <div class="menu-card-body">
+            <h3 class="menu-card-title">Pistache Supremo</h3>
+            <p class="menu-card-desc">Ganache pura de pistache italiano, creme suave e amendoim torrado granulado para textura crocante.</p>
+            <div class="menu-card-action">
+              <div class="menu-price" data-preco-media="54.90"><span class="preco-a-partir">a partir de</span> R$ 44,90</div>
+              <button class="btn-add-cart" onclick="abrirPedido(this)"><i class="bi bi-bag-plus"></i> Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <p class="no-results" id="semResultado" hidden>Nenhuma pizza encontrada</p>
+  </main>
+
+  <!-- BOTÃO FLUTUANTE DO CARRINHO -->
+  <button class="cart-floating-btn" id="openCartBtn" onclick="toggleCarrinho()" title="Ver Pedido">
+    <i class="bi bi-cart3"></i>
+    <span class="cart-badge" id="cartCount">0</span>
+  </button>
+
+  <!-- DRAWER / LATERAL DO CARRINHO -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCarrinho()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3><i class="bi bi-bag-check"></i> Seu Pedido</h3>
+      <button class="btn-close-cart" onclick="toggleCarrinho()">&times;</button>
+    </div>
+    
+    <div class="cart-drawer-body" id="cartItemsContainer">
+      <div class="cart-empty-msg">
+        <i class="bi bi-cart-x"></i>
+        <p>Seu carrinho está vazio.</p>
+        <span style="font-size: 13px;">Adicione uma pizza deliciosa para começar!</span>
+      </div>
+    </div>
+
+    <div class="cart-drawer-footer">
+      <form id="formEntrega" class="delivery-form" novalidate>
+        <h4><i class="bi bi-geo-alt-fill"></i> Endereço de entrega</h4>
+        <div class="form-group">
+          <label for="entrega-rua">Rua *</label>
+          <input type="text" id="entrega-rua" name="rua" autocomplete="street-address" placeholder="Ex: Av. Paris" required>
+        </div>
+        <div class="delivery-row">
+          <div class="form-group">
+            <label for="entrega-numero">Número *</label>
+            <input type="text" id="entrega-numero" name="numero" inputmode="numeric" placeholder="Ex: 84" required>
+          </div>
+          <div class="form-group">
+            <label for="entrega-cep">CEP *</label>
+            <input type="text" id="entrega-cep" name="cep" inputmode="numeric" placeholder="00000-000" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="entrega-bairro">Bairro *</label>
+          <input type="text" id="entrega-bairro" name="bairro" placeholder="Ex: Bonsucesso" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-cidade">Cidade *</label>
+          <input type="text" id="entrega-cidade" name="cidade" placeholder="Ex: Rio de Janeiro" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-telefone">Telefone *</label>
+          <input type="tel" id="entrega-telefone" name="telefone" autocomplete="tel" placeholder="(21) 99999-9999" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-referencia">Ponto de referência</label>
+          <input type="text" id="entrega-referencia" name="referencia" placeholder="Ex: próximo à praça (opcional)">
+        </div>
+        <p class="delivery-error" id="deliveryError" role="alert" hidden></p>
+      </form>
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <span id="cartTotalPrice" style="color: var(--primary);">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout-whatsapp" onclick="finalizarPedidoWhatsapp()">
+        <i class="bi bi-whatsapp"></i> Enviar Pedido via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- RODAPÉ MODERNO -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="tipo">
+          <a href="inicio.html" class="logo-link logo-link--footer"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="56" height="56" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <p>A melhor experiência em pizzas artesanais e entrega expressa do Rio de Janeiro. Ingredientes selecionados e muito sabor.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contatos & Delivery</h4>
+        <div class="footer-icone">
+          <a href="https://wa.me/5521978829797" target="_blank">
+            <img src="Imagens-Cardapio/whatsapp-24px.png" alt="WhatsApp"> (21) 97882-9797
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <img src="Imagens-Cardapio/instagram-24px.png" alt="Instagram"> @PizzaDelivery
+          </a>
+          <p><img src="Imagens-Cardapio/telefone-24px.png" alt="Telefone"> (21) 4002-8922</p>
+          <p><img src="Imagens-Cardapio/maps-24px.png" alt="Endereço"> Av. Paris, 84 - Rio de Janeiro</p>
+        </div>
+      </div>
+
+      <div class="footer-section footer-parceiros">
+        <h4>Parceiros Oficiais</h4>
+        <div class="logo-grid">
+          <img src="Imagens-Cardapio/logo-ifood.png" alt="iFood">
+          <img src="Imagens-Cardapio/logo-coca-cola.png" alt="Coca-Cola">
+          <img src="Imagens-Cardapio/logo-sadia.png" alt="Sadia">
+          <img src="Imagens-Cardapio/logo-catupiry.png" alt="Catupiry">
+          <img src="Imagens-Cardapio/logo-heinz.png" alt="Heinz">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pizzaria Delivery - Todos os direitos reservados. Feito com amor por boa comida.</p>
+    </div>
+  </footer>
+
+  <!-- CARRINHO (cart.js) + BUSCA/FILTROS -->
+  <script src="cart.js"></script>
+  <script>
+    var categoriaAtual = 'todas';
+
+    function normalizar(txt) {
+      return (txt || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function aplicarFiltros() {
+      var termo = normalizar(document.getElementById('buscaPizza').value.trim());
+      var visiveis = 0;
+      document.querySelectorAll('.menu-card').forEach(function (card) {
+        var categoria = card.dataset.category;
+        var texto = normalizar(card.querySelector('.menu-card-title').textContent + ' ' + card.querySelector('.menu-card-desc').textContent);
+        var okCategoria = categoriaAtual === 'todas' || categoria === categoriaAtual;
+        var okBusca = !termo || texto.indexOf(termo) !== -1;
+        var mostrar = okCategoria && okBusca;
+        card.style.display = mostrar ? '' : 'none';
+        if (mostrar) visiveis++;
+      });
+      // Esconde a seção inteira quando nenhum card dela está visível.
+      document.querySelectorAll('.menu-section').forEach(function (secao) {
+        var algum = Array.from(secao.querySelectorAll('.menu-card')).some(function (c) { return c.style.display !== 'none'; });
+        secao.style.display = algum ? '' : 'none';
+      });
+      document.getElementById('semResultado').hidden = visiveis !== 0;
+    }
+
+    function filtrarCategoria(categoria, btn) {
+      document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('active'); });
+      if (btn) btn.classList.add('active');
+      categoriaAtual = categoria;
+      aplicarFiltros();
+    }
+
+    document.getElementById('buscaPizza').addEventListener('input', aplicarFiltros);
+  </script>
+
+  <!-- MODAL DE PEDIDO: tamanho + inteira / meio a meio -->
+  <div class="pedido-overlay" id="pedidoOverlay" hidden>
+    <div class="pedido-modal" role="dialog" aria-modal="true" aria-labelledby="pedidoTitulo">
+      <button type="button" class="pedido-close" onclick="fecharPedido()" aria-label="Fechar">&times;</button>
+      <h3 id="pedidoTitulo">Montar pedido</h3>
+      <p>Pizza: <strong id="pedidoPizza"></strong></p>
+      <fieldset class="pedido-fieldset">
+        <legend>Tamanho</legend>
+        <label class="pedido-opcao"><input type="radio" name="pedidoTamanho" value="Pequena" onchange="atualizarPrecoPedido()"> Pequena &middot; 25 cm &middot; 4 fatias &mdash; <strong data-preco-tamanho="Pequena"></strong></label>
+        <label class="pedido-opcao"><input type="radio" name="pedidoTamanho" value="Média" checked onchange="atualizarPrecoPedido()"> Média &middot; 30 cm &middot; 6 fatias &mdash; <strong data-preco-tamanho="Média"></strong></label>
+        <label class="pedido-opcao"><input type="radio" name="pedidoTamanho" value="Grande" onchange="atualizarPrecoPedido()"> Grande &middot; 35 cm &middot; 8 fatias &mdash; <strong data-preco-tamanho="Grande"></strong></label>
+      </fieldset>
+      <fieldset class="pedido-fieldset">
+        <legend>Tipo</legend>
+        <label class="pedido-opcao"><input type="radio" name="pedidoTipo" value="Inteira" checked onchange="atualizarPrecoPedido()"> Inteira &mdash; toda de um sabor</label>
+        <label class="pedido-opcao"><input type="radio" name="pedidoTipo" value="Meio a meio" onchange="atualizarPrecoPedido()"> Meio a meio &mdash; dois sabores</label>
+      </fieldset>
+      <div class="form-group" id="pedidoSegundoSaborWrap" hidden>
+        <label for="pedidoSegundoSabor">Segundo sabor</label>
+        <select id="pedidoSegundoSabor" onchange="atualizarPrecoPedido()"></select>
+        <p class="pedido-regra">Na pizza meio a meio, o preço é o do sabor mais caro naquele tamanho.</p>
+      </div>
+      <p class="pedido-preco">Preço: <strong id="pedidoPreco"></strong></p>
+      <div class="pedido-actions">
+        <button type="button" class="btn-add-cart" onclick="confirmarPedido()">Adicionar ao carrinho</button>
+        <button type="button" class="btn-cancelar" onclick="fecharPedido()">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

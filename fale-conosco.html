@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+  <link rel="shortcut icon" href="Imagens-Cardapio/logo-icone.png" type="image/png">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="fale-conosco.css">
+  <title>Fale Conosco | Pizzaria Delivery</title>
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <section class="top-header">
+      <div class="interface">
+        <div class="logotipo">
+          <a href="inicio.html" class="logo-link"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="48" height="48" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <div class="top-header-info">
+          <span><i class="bi bi-clock-fill"></i> Atendimento ao cliente</span>
+          <span><i class="bi bi-headset"></i> Resposta em até 24h</span>
+        </div>
+        <div class="midia-social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link social-instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://web.whatsapp.com/" target="_blank" rel="noopener" class="social-link social-whatsapp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link social-facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-header">
+      <div class="interface">
+        <nav>
+          <ul>
+            <li><a href="inicio.html"><i class="bi bi-house-door"></i> INÍCIO</a></li>
+            <li><a href="Cardapio.html"><i class="bi bi-book"></i> CARDÁPIO</a></li>
+            <li><a href="Lojas.html"><i class="bi bi-shop"></i> LOJAS</a></li>
+            <li><a href="fale-conosco.html" class="active"><i class="bi bi-chat-dots"></i> FALE CONOSCO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </header>
+
+  <main class="interface contact-main">
+    <div class="contact-card">
+      <div class="contact-header">
+        <h2>Deixe sua Mensagem</h2>
+        <p>Elogios, dúvidas, sugestões ou feedbacks sobre nosso atendimento e sabores.</p>
+      </div>
+
+      <div class="contact-body">
+        <span class="campo-obrigatorio-badge"><i class="bi bi-info-circle"></i> Todos os campos são de preenchimento obrigatório</span>
+
+        <form id="faleConoscoForm">
+          <p class="form-success" id="contatoSucesso" hidden>Mensagem enviada com sucesso! Em breve entraremos em contato.</p>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="assunto">Tipo de Mensagem</label>
+              <select name="assunto" id="assunto" required>
+                <option value="">Selecione...</option>
+                <option value="elogio">✨ Elogio</option>
+                <option value="sugestao">💡 Sugestão</option>
+                <option value="duvida">❓ Dúvida</option>
+                <option value="reclamacao">⚠️ Reclamação</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="section">Unidade / Localidade</label>
+              <select name="section" id="section" required>
+                <option value="">Selecione...</option>
+                <option value="Barra da Tijuca">Barra da Tijuca</option>
+                <option value="Copacabana">Copacabana</option>
+                <option value="Catete">Catete</option>
+                <option value="Tijuca">Tijuca</option>
+                <option value="Vila Isabel">Vila Isabel</option>
+                <option value="Méier">Méier</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="nome">Nome Completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex: Robson Silva" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone / WhatsApp</label>
+              <input type="tel" id="telefone" name="telefone" placeholder="(21) 99999-9999" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea name="mensagem" id="mensagem" rows="4" placeholder="Escreva detalhadamente a sua mensagem..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit-contact">
+            <i class="bi bi-send-fill"></i> Enviar Mensagem
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- RODAPÉ MODERNO -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="tipo">
+          <a href="inicio.html" class="logo-link logo-link--footer"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="56" height="56" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <p>A melhor experiência em pizzas artesanais e entrega expressa do Rio de Janeiro. Ingredientes selecionados e muito sabor.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contatos & Delivery</h4>
+        <div class="footer-icone">
+          <a href="https://wa.me/5521978829797" target="_blank">
+            <img src="Imagens-Cardapio/whatsapp-24px.png" alt="WhatsApp"> (21) 97882-9797
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <img src="Imagens-Cardapio/instagram-24px.png" alt="Instagram"> @PizzaDelivery
+          </a>
+          <p><img src="Imagens-Cardapio/telefone-24px.png" alt="Telefone"> (21) 4002-8922</p>
+          <p><img src="Imagens-Cardapio/maps-24px.png" alt="Endereço"> Av. Paris, 84 - Rio de Janeiro</p>
+        </div>
+      </div>
+
+      <div class="footer-section footer-parceiros">
+        <h4>Parceiros Oficiais</h4>
+        <div class="logo-grid">
+          <img src="Imagens-Cardapio/logo-ifood.png" alt="iFood">
+          <img src="Imagens-Cardapio/logo-coca-cola.png" alt="Coca-Cola">
+          <img src="Imagens-Cardapio/logo-sadia.png" alt="Sadia">
+          <img src="Imagens-Cardapio/logo-catupiry.png" alt="Catupiry">
+          <img src="Imagens-Cardapio/logo-heinz.png" alt="Heinz">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pizzaria Delivery - Todos os direitos reservados. Feito com amor por boa comida.</p>
+    </div>
+  </footer>
+
+
+  <script>
+    document.getElementById('faleConoscoForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('contatoSucesso').hidden = false;
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

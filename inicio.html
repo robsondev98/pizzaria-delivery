@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria Delivery | Sabor Artesanal & Ingredientes Selecionados</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="inicio.css">
+  <link rel="stylesheet" href="cart.css">
+  <link rel="shortcut icon" href="Imagens-Cardapio/logo-icone.png" type="image/png">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <section class="top-header">
+      <div class="interface">
+        <div class="logotipo">
+          <a href="inicio.html" class="logo-link"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="48" height="48" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <div class="top-header-info">
+          <span><i class="bi bi-clock-fill"></i> Ter a Dom: 18h às 23h30</span>
+          <span><i class="bi bi-geo-alt-fill"></i> Rio de Janeiro - RJ</span>
+        </div>
+        <div class="midia-social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="social-link social-instagram" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://web.whatsapp.com/" target="_blank" rel="noopener" class="social-link social-whatsapp" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="social-link social-facebook" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-header">
+      <div class="interface">
+        <nav>
+          <ul>
+            <li><a href="inicio.html" class="active"><i class="bi bi-house-door"></i> INÍCIO</a></li>
+            <li><a href="Cardapio.html"><i class="bi bi-book"></i> CARDÁPIO</a></li>
+            <li><a href="Lojas.html"><i class="bi bi-shop"></i> LOJAS</a></li>
+            <li><a href="fale-conosco.html"><i class="bi bi-chat-dots"></i> FALE CONOSCO</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">🍕 Autêntica Pizza Italiana</span>
+      <h1>A Melhor Pizza da Cidade com <span>Sabor Inigualável</span></h1>
+      <p>Massa artesanal de fermentação lenta, molho de tomate pelado italiano e os ingredientes mais nobres do mercado direto na sua mesa.</p>
+      <div class="hero-buttons">
+        <a href="Cardapio.html" class="btn-primary"><i class="bi bi-fire"></i> Fazer Pedido Agora</a>
+        <a href="#destaques" class="btn-secondary"><i class="bi bi-stars"></i> Ver Destaques</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <div class="interface">
+    <section class="features-bar">
+      <div class="feature-box">
+        <i class="bi bi-clock-history"></i>
+        <div>
+          <h4>Massa 48h</h4>
+          <p>Leve, crocante e de fácil digestão</p>
+        </div>
+      </div>
+      <div class="feature-box feature-box--fresco">
+        <i class="bi bi-shield-check"></i>
+        <div>
+          <h4>Ingredientes Nobres</h4>
+          <p>Queijos selecionados e frescos</p>
+        </div>
+      </div>
+      <div class="feature-box">
+        <i class="bi bi-lightning-charge"></i>
+        <div>
+          <h4>Entrega Rápida</h4>
+          <p>Sua pizza chega quentinha</p>
+        </div>
+      </div>
+      <div class="feature-box">
+        <i class="bi bi-heart-fill"></i>
+        <div>
+          <h4>Receita de Família</h4>
+          <p>Amor e tradição em cada fatia</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="about interface">
+    <span class="section-tag">Nossa Paixão</span>
+    <h2 class="section-title">Sobre a Pizzaria Delivery</h2>
+    <p class="about-text">
+      Desde 2025, a Pizzaria Delivery se dedica a oferecer pizzas artesanais de alta qualidade.
+      Combinamos a tradicional arte da pizza napolitana com a inovação de recheios generosos e marcantes.
+      Cada pedido é assado em forno de alta temperatura para garantir aquela borda dourada e aerada irresistível.
+    </p>
+  </section>
+
+  <!-- DESTAQUES DO CARDÁPIO -->
+  <section id="destaques" class="menu-highlights">
+    <div class="interface">
+      <div class="menu-highlights-header">
+        <span class="section-tag">Mais Pedidas</span>
+        <h2 class="section-title">Nossos Destaques do Cardápio</h2>
+        <p style="color: var(--text-muted); max-width: 550px; margin: 0 auto;">Pizzas preparadas artesanalmente que conquistaram o coração dos nossos clientes.</p>
+      </div>
+
+      <div class="highlights-grid">
+        <!-- Card 1 -->
+        <div class="pizza-card">
+          <div class="pizza-card-img-wrapper">
+            <span class="pizza-badge">Favorita</span>
+            <img src="Imagens-Cardapio/Bufala.png" alt="Pizza de Búfala" />
+          </div>
+          <div class="pizza-card-body">
+            <h3>Búfala Premium</h3>
+            <p>Molho de tomate especial, mussarela de búfala fresca, tomate cereja confitado, manjericão e orégano fresco.</p>
+            <div class="pizza-card-footer">
+              <div class="pizza-price"><span class="preco-a-partir">a partir de</span> R$ 44,90</div>
+              <a href="Cardapio.html" class="btn-card"><i class="bi bi-plus-circle"></i> Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="pizza-card">
+          <div class="pizza-card-img-wrapper">
+            <span class="pizza-badge">Top 1</span>
+            <img src="Imagens-Cardapio/pepperoni.png" alt="Pizza de Pepperoni" />
+          </div>
+          <div class="pizza-card-body">
+            <h3>Pepperoni Especial</h3>
+            <p>Generosas fatias de pepperoni especial crocante, queijo mussarela gratinado e azeitonas pretas.</p>
+            <div class="pizza-card-footer">
+              <div class="pizza-price"><span class="preco-a-partir">a partir de</span> R$ 48,90</div>
+              <a href="Cardapio.html" class="btn-card"><i class="bi bi-plus-circle"></i> Pedir</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="pizza-card">
+          <div class="pizza-card-img-wrapper">
+            <span class="pizza-badge">Gourmet</span>
+            <img src="Imagens-Cardapio/rucula-com-tomate-seco.png" alt="Pizza de Rúcula com Tomate Seco" />
+          </div>
+          <div class="pizza-card-body">
+            <h3>Rúcula &amp; Tomate Seco</h3>
+            <p>Base crocante com mussarela, queijo parmesão ralado na hora, tomates secos artesanais e rúcula fresca.</p>
+            <div class="pizza-card-footer">
+              <div class="pizza-price"><span class="preco-a-partir">a partir de</span> R$ 42,90</div>
+              <a href="Cardapio.html" class="btn-card"><i class="bi bi-plus-circle"></i> Pedir</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="view-all-wrapper">
+        <a href="Cardapio.html" class="btn-primary"><i class="bi bi-grid-fill"></i> Ver Cardápio Completo com +15 Sabores</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ MODERNO -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="tipo">
+          <a href="inicio.html" class="logo-link logo-link--footer"><img class="logo-icone" src="Imagens-Cardapio/logo-icone.png" alt="Ícone Pizzaria Delivery" width="56" height="56" /><span class="logo-texto"><span class="logo-nome">Pizzaria</span><span class="logo-delivery">DELIVERY</span></span></a>
+        </div>
+        <p>A melhor experiência em pizzas artesanais e entrega expressa do Rio de Janeiro. Ingredientes selecionados e muito sabor.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contatos & Delivery</h4>
+        <div class="footer-icone">
+          <a href="https://wa.me/5521978829797" target="_blank">
+            <img src="Imagens-Cardapio/whatsapp-24px.png" alt="WhatsApp"> (21) 97882-9797
+          </a>
+          <a href="https://instagram.com" target="_blank">
+            <img src="Imagens-Cardapio/instagram-24px.png" alt="Instagram"> @PizzaDelivery
+          </a>
+          <p>
+            <img src="Imagens-Cardapio/telefone-24px.png" alt="Telefone"> (21) 4002-8922
+          </p>
+          <p>
+            <img src="Imagens-Cardapio/maps-24px.png" alt="Endereço"> Av. Paris, 84 - Rio de Janeiro
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-section footer-parceiros">
+        <h4>Parceiros Oficiais</h4>
+        <div class="logo-grid">
+          <img src="Imagens-Cardapio/logo-ifood.png" alt="iFood">
+          <img src="Imagens-Cardapio/logo-coca-cola.png" alt="Coca-Cola">
+          <img src="Imagens-Cardapio/logo-sadia.png" alt="Sadia">
+          <img src="Imagens-Cardapio/logo-catupiry.png" alt="Catupiry">
+          <img src="Imagens-Cardapio/logo-heinz.png" alt="Heinz">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Pizzaria Delivery - Todos os direitos reservados. Feito com amor por boa comida.</p>
+    </div>
+  </footer>
+
+
+  <!-- BOTÃO FLUTUANTE DO CARRINHO (compartilhado com o cardápio via cart.js) -->
+  <button class="cart-floating-btn" id="openCartBtn" onclick="toggleCarrinho()" title="Ver Pedido">
+    <i class="bi bi-cart3"></i>
+    <span class="cart-badge" id="cartCount">0</span>
+  </button>
+
+  <!-- DRAWER / LATERAL DO CARRINHO -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCarrinho()"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3><i class="bi bi-bag-check"></i> Seu Pedido</h3>
+      <button class="btn-close-cart" onclick="toggleCarrinho()">&times;</button>
+    </div>
+    <div class="cart-drawer-body" id="cartItemsContainer">
+      <div class="cart-empty-msg">
+        <i class="bi bi-cart-x"></i>
+        <p>Seu carrinho está vazio.</p>
+        <span style="font-size: 13px;">Adicione uma pizza deliciosa para começar!</span>
+      </div>
+    </div>
+    <div class="cart-drawer-footer">
+      <form id="formEntrega" class="delivery-form" novalidate>
+        <h4><i class="bi bi-geo-alt-fill"></i> Endereço de entrega</h4>
+        <div class="form-group">
+          <label for="entrega-rua">Rua *</label>
+          <input type="text" id="entrega-rua" name="rua" autocomplete="street-address" placeholder="Ex: Av. Paris" required>
+        </div>
+        <div class="delivery-row">
+          <div class="form-group">
+            <label for="entrega-numero">Número *</label>
+            <input type="text" id="entrega-numero" name="numero" inputmode="numeric" placeholder="Ex: 84" required>
+          </div>
+          <div class="form-group">
+            <label for="entrega-cep">CEP *</label>
+            <input type="text" id="entrega-cep" name="cep" inputmode="numeric" placeholder="00000-000" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="entrega-bairro">Bairro *</label>
+          <input type="text" id="entrega-bairro" name="bairro" placeholder="Ex: Bonsucesso" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-cidade">Cidade *</label>
+          <input type="text" id="entrega-cidade" name="cidade" placeholder="Ex: Rio de Janeiro" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-telefone">Telefone *</label>
+          <input type="tel" id="entrega-telefone" name="telefone" autocomplete="tel" placeholder="(21) 99999-9999" required>
+        </div>
+        <div class="form-group">
+          <label for="entrega-referencia">Ponto de referência</label>
+          <input type="text" id="entrega-referencia" name="referencia" placeholder="Ex: próximo à praça (opcional)">
+        </div>
+        <p class="delivery-error" id="deliveryError" role="alert" hidden></p>
+      </form>
+      <div class="cart-total-row">
+        <span>Total:</span>
+        <span id="cartTotalPrice" style="color: var(--primary);">R$ 0,00</span>
+      </div>
+      <button class="btn-checkout-whatsapp" onclick="finalizarPedidoWhatsapp()">
+        <i class="bi bi-whatsapp"></i> Enviar Pedido via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="cart.js"></script>
+
+</body>
+</html>

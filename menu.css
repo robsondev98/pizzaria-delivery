@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+
+:root {
+  --primary: #c92a2a;        /* Vermelho pizza intenso */
+  --primary-dark: #a61e1e;   /* Vermelho escuro */
+  --accent: #d97706;         /* Dourado toscano quente */
+  --accent-light: #f59e0b;
+  --dark: #1f1614;           /* Preto forno a lenha */
+  --text-main: #2d2624;
+  --text-muted: #6b5e59;
+  --bg-warm: #f7ede2;        /* Tom de massa artesanal / pergaminho quente */
+  --header-bg: #ecd9c6;      /* Fundo amadeirado/creme rústico aconchegante */
+  --white: #ffffff;
+  --shadow-sm: 0 4px 14px rgba(60, 30, 20, 0.08);
+  --shadow-md: 0 8px 24px rgba(60, 30, 20, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --transition: all 0.25s ease-in-out;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--bg-warm);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.interface {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===================================================
+   CABEÇALHO COM TONS QUENTES DE PIZZARIA
+=================================================== */
+header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 6px 18px rgba(35, 20, 15, 0.15);
+}
+
+/* Barra Superior: Fundo creme-amanteigado quente (estilo farinha/massa artesanal) */
+.top-header {
+  background: linear-gradient(180deg, #fceddc 0%, #f5dfca 100%);
+  padding: 10px 0;
+  border-bottom: 2px solid #e0be9b;
+}
+
+.top-header > .interface {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo: icone + texto em HTML (nunca some, sempre nitido) */
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-link .logo-icone {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.25s ease;
+}
+
+.logo-link:hover .logo-icone {
+  transform: scale(1.05);
+}
+
+.logo-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.logo-nome {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #3b231a;
+}
+
+.logo-delivery {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  color: #c92a2a;
+}
+
+.top-header-info {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  color: #4a342a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.top-header-info span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.top-header-info i {
+  color: var(--primary);
+  font-size: 17px;
+}
+
+.midia-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Redes sociais: cada rede com sua cor de marca, icone branco */
+.midia-social a.social-link {
+  width: 44px;
+  height: 44px;
+  font-size: 19px;
+  border-radius: 50%;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.midia-social a.social-link:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+}
+
+.social-instagram {
+  background: linear-gradient(45deg, #833ab4, #e1306c, #f77737);
+}
+
+.social-whatsapp {
+  background-color: #25d366;
+}
+
+.social-facebook {
+  background-color: #1877f2;
+}
+
+/* Barra de Navegação: Vermelho escuro italiano com texto dourado/branco */
+.bottom-header {
+  background: linear-gradient(90deg, #941b1b 0%, #b82222 50%, #941b1b 100%);
+  border-bottom: 3px solid #d97706;
+}
+
+.bottom-header nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  list-style: none;
+  gap: 6px;
+  padding: 4px 0;
+}
+
+.bottom-header nav ul li a {
+  color: #fff9f5;
+  padding: 13px 22px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.bottom-header nav ul li a:hover,
+.bottom-header nav ul li a.active {
+  color: #ffffff;
+  background-color: rgba(0, 0, 0, 0.25);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 850px) {
+  .top-header-info {
+    display: none;
+  }
+  .bottom-header nav ul {
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 6px 0;
+  }
+  .bottom-header nav ul li a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+.preco-a-partir { font-size: 13px; font-weight: 400; color: #705b53; }
